@@ -1,0 +1,9 @@
+[package]
+name = "h5tui-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.51", features = ["derive"] }
+hdf5 = { path = "src/ext/hdf5-rust/hdf5" }
+ratatui = "0.29.0"
